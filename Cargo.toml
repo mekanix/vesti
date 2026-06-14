@@ -1,0 +1,24 @@
+[package]
+name = "vesti"
+version = "0.1.0"
+edition = "2024"
+description = "A simple RSS/Atom feed reader built with Rust and Iced."
+license = "BSD-2-Clause"
+
+[dependencies]
+iced = { version = "0.14", features = ["tokio", "image"] }
+iced_drop = { version = "0.2", features = ["helpers"] }
+feed-rs = "2.3"
+reqwest = { version = "0.12", default-features = false, features = ["rustls-tls", "gzip", "deflate", "brotli"] }
+tokio = { version = "1", features = ["rt-multi-thread"] }
+chrono = { version = "0.4", features = ["serde"] }
+html2text = "0.17"
+open = "5"
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+dirs = "5.0"
+diesel = { version = "2.2", features = ["sqlite", "chrono"] }
+diesel_migrations = { version = "2.2", features = ["sqlite"] }
+libsqlite3-sys = { version = "0.30", features = ["bundled"] }
+image = "0.25"
+ksni = "0.3"
